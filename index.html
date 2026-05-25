@@ -278,6 +278,15 @@
       font-size: .8rem;
     }
 
+    .card-bullets li code {
+      font-family: 'Outfit', sans-serif;
+      font-size: .85rem;
+      background: var(--tag-bg);
+      color: var(--ink-mid);
+      padding: .05rem .35rem;
+      border-radius: 2px;
+    }
+
     .tags {
       display: flex;
       flex-wrap: wrap;
@@ -370,13 +379,44 @@
     <div class="section-header">
       <h2>Engineering Projects</h2>
       <div class="rule"></div>
-      <span class="count">2 projects</span>
+      <span class="count">4 projects</span>
     </div>
 
     <div class="projects">
 
       <div class="card">
         <div class="card-index"><span>01</span></div>
+        <div class="card-body">
+          <div class="card-top">
+            <h3>Automated Pancake-Making Robot</h3>
+            <span class="card-year">2025–2026</span>
+          </div>
+          <p class="card-collab"><strong>Team</strong> 15-person capstone &nbsp;·&nbsp; Software sub-team with Daniel Mejenny and Mainz Mutsengi</p>
+          <p class="card-desc">
+            Senior design project integrating an AR4 6-axis robot arm with a Raspberry Pi
+            touchscreen interface to autonomously cook, flip, plate, and top pancakes — a
+            full-stack hardware-software system built end-to-end with a three-person team.
+          </p>
+          <ul class="card-bullets">
+            <li>Integrated the AR4 robot arm control layer with the Pygame-based touchscreen UI, wiring user input to live motion sequencing</li>
+            <li>Designed and tuned the movement sequences for flipping, plating, and dispensing toppings across a 35-position motion path</li>
+            <li>Co-developed and modified <code>move.py</code> — the safety-aware AR4 control module — including live calibration checking and an E-stop hard-halt routine that flushes the serial buffer to kill queued commands</li>
+            <li>Implemented threaded order execution so the UI remains responsive while the arm runs the full cook sequence in the background</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">AR4 Robot Arm</span>
+            <span class="tag">Raspberry Pi</span>
+            <span class="tag">Pygame</span>
+            <span class="tag">I2C / SPI</span>
+            <span class="tag">Serial Comms</span>
+            <span class="tag">Senior Project</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-index"><span>02</span></div>
         <div class="card-body">
           <div class="card-top">
             <h3>Smart Door Lock</h3>
@@ -404,7 +444,36 @@
       </div>
 
       <div class="card">
-        <div class="card-index"><span>02</span></div>
+        <div class="card-index"><span>03</span></div>
+        <div class="card-body">
+          <div class="card-top">
+            <h3>SweeperBot Cleaning Rover</h3>
+            <span class="card-year">2025</span>
+          </div>
+          <p class="card-collab"><strong>Team</strong> Allison Lee &nbsp;·&nbsp; Anthony Falcon &nbsp;·&nbsp; Sponsored by Yanko Kranov</p>
+          <p class="card-desc">
+            Junior design project — a dual-function cleaning rover combining mechanical
+            sweeping brushes with a rear vacuum system, controlled by Arduino and built
+            with custom 3D-printed structural components.
+          </p>
+          <ul class="card-bullets">
+            <li>Programmed the dual DC-motor brush system driven by an L298N motor driver, using a potentiometer for live speed control</li>
+            <li>Designed an inward-sweeping motion pattern to funnel debris toward the central vacuum intake</li>
+            <li>Prototyped a wireless control circuit as a stretch goal; pivoted to a reliable wired backup when wireless couldn't be finalized in time</li>
+            <li>Contributed to the team's mid-project pivot from brush-only to a hybrid brush + vacuum approach after sweep-alone testing proved insufficient</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Arduino</span>
+            <span class="tag">L298N Driver</span>
+            <span class="tag">DC Motors</span>
+            <span class="tag">Embedded Systems</span>
+            <span class="tag">Team Project</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-index"><span>04</span></div>
         <div class="card-body">
           <div class="card-top">
             <h3>Sparse Matrix Research</h3>
